@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+    body {
+        background-color: #f8f9fa;
+        color: #1B263B;
+    }
+
+    .full-height {
+        min-height: 100vh;
+        display: flex;
+        align-items: center; 
+    }
+
+    .navbar { 
+        background-color: #1B263B !important; 
+        border-bottom: 2px solid #C2A878; 
+    }
+    .nav-link, .navbar-brand { 
+        color: #E0E1DD !important; 
+    }
+    .nav-link:hover { 
+        color: #C2A878 !important; 
+    }
+    .dropdown-menu { 
+        background-color: #415A77; 
+        border: none; 
+    }
+    .dropdown-item { 
+        color: #ffffff; 
+    }
+    .dropdown-item:hover { 
+        background-color: #C2A878; 
+        color: #1B263B; 
+    }
+
+    .btn-primary {
+        background-color: #1B263B !important;
+        border-color: #1B263B !important;
+        color: #E0E1DD !important;
+        transition: 0.3s;
+    }
+    .btn-primary:hover {
+        background-color: #C2A878 !important;
+        border-color: #C2A878 !important;
+        color: #1B263B !important;
+    }
+
+    .card {
+        border: none;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    @media (max-width: 768px) {
+        .full-height {
+            padding-top: 80px;
+            padding-bottom: 50px;
+            height: auto; 
+            min-height: 100vh;
+        }
+    }
+
+.my-icon {
+    color: #C2A878; 
+    font-size: 2rem;
+}
+
+    .main-footer {
+        background-color: #1B263B;
+        color: #E0E1DD;
+        padding: 60px 0 20px;
+        border-top: 4px solid #C2A878;
+    }
+    .footer-title {
+        color: #C2A878;
+        font-weight: bold;
+        margin-bottom: 25px;
+        position: relative;
+    }
+    .footer-title::after {
+        content: '';
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background-color: #C2A878;
+    }
+    .footer-links a {
+        color: #E0E1DD;
+        text-decoration: none;
+        transition: 0.3s;
+        display: block;
+        margin-bottom: 10px;
+    }
+    .footer-links a:hover {
+        color: #C2A878;
+        padding-left: 10px;
+    }
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+        background-color: rgba(224, 225, 221, 0.1);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: #C2A878;
+        font-size: 1.5rem;
+        transition: 0.4s;
+        margin-right: 10px;
+        border: 1px solid rgba(194, 168, 120, 0.3);
+    }
+    .social-icons a:hover {
+        background-color: #C2A878;
+        color: #1B263B;
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(194, 168, 120, 0.4);
+    }
+    .footer-bottom {
+        border-top: 1px solid rgba(224, 225, 221, 0.1);
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+</style>
+    <title>Abdullah Portfolio</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top"> <div class="container-fluid">
+    <a class="navbar-brand" href="#"><strong>Abdullah</strong></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation" style="background-color: #E0E1DD;">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#projects" role="button" data-bs-toggle="dropdown" aria-expanded="false">Projects</a>
+          <ul class="dropdown-menu">
+            <li><a href="#wallet" class="dropdown-item" href="#">E-Wallet</a></li>
+            <li><a href="#store" class="dropdown-item" href="#">Store Al-Korashi</a></li>
+            <li><a href="#educs" class="dropdown-item" href="#">EduCS</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="home-section full-height">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 order-2 order-md-1 text-center text-md-start">
+                <h1 class="display-4 fw-bold">Hi, I'm <span style="color: #C2A878;">Abdullah</span></h1>
+                <p class="lead">Software Engineering Student & Web Developer. Specialized in building backend and sometimes frontend.</p>
+                <div class="mt-4">
+                    <a href="#about" class="btn btn-primary btn-lg me-2">About me</a>
+                </div>
+            </div>
+            <div class="col-md-6 text-center order-1 order-md-2 mb-4 mb-md-0">
+                <img src="images/my_photo.jpeg" alt="Abdullah" class="img-fluid rounded-circle shadow-lg" style="border: 5px solid #C2A878; max-width: 320px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5" style="background-color: #E0E1DD;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                <h2 class="display-5 fw-bold" style="color: #1B263B;">About <span style="color: #C2A878;">Me</span></h2>
+                <div style="width: 80px; height: 4px; background-color: #C2A878; margin: 10px auto;"></div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="card p-4 shadow-sm" style="border-left: 5px solid #1B263B;">
+                    <p class="lead" style="color: #1B263B; line-height: 1.8;">
+                        I am a **Software Engineering Student** driven by a deep passion for **Logic** and complex problem-solving. For me, programming isn't just about writing code; it's a way to challenge my intelligence and build smarter systems.
+                    </p>
+                    <p style="color: #415A77;">
+                        My core expertise lies in **Backend Development**, where I focus on building robust and scalable architectures. I enjoy working with **Java Spring Boot** and managing structured data using **Oracle Database**. 
+                    </p>
+                    <p style="color: #415A77;">
+                        I am constantly evolving my skills, aiming to bridge the gap between logical thinking and high-performance software, ensuring every project I work on—like <strong>EduCS</strong> or <strong>AL KORASHY Store</strong>—is built on a solid technical foundation.
+                    </p>
+                    
+                    <div class="mt-">
+                        <span class="badge px-3 py-2" style="background-color: #415A77; color: #E0E1DD;">Java Spring Boot</span>
+                        <span class="badge px-3 py-2" style="background-color: #C2A878; color: #1B263B;">Oracle DB</span>
+                        <span class="badge px-3 py-2" style="background-color: #1B263B; color: #E0E1DD;">Backend Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="skills" class="py-5" style="background-color: #f8f9fa;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold" style="color: #1B263B;">Technical <span style="color: #C2A878;">Skills</span></h2>
+            <div style="width: 60px; height: 3px; background-color: #C2A878; margin: 10px auto;"></div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card p-4 h-100 shadow-sm border-0">
+                    <h4 class="mb-4" style="color: #1B263B;"><i class="bi bi-code-slash"></i> Java Backend</h4>
+                    
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span> Java basics</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 100%; background-color: #1B263B;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span> Java OOP</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 100%; background-color: #1B263B;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span> collection</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 100%; background-color: #1B263B;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span> algorithms </span>
+                            <span>30%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 30%; background-color: #415A77;"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span>Java Spring Boot & Servlets</span>
+                            <span>0%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 0%; background-color: #415A77;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card p-4 h-100 shadow-sm border-0">
+                    <h4 class="mb-4" style="color: #1B263B;"><i class="bi bi-database"></i> Database & Tools</h4>
+                    
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span>Oracle Database (SQL)</span>
+                            <span>0%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 0%; background-color: #C2A878;"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span>GitHub && git</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar" role="progressbar" style="width: 60%; background-color: #1B263B;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <h5 class="text-muted mb-3">Core Concepts</h5>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <span class="badge rounded-pill border p-2 text-dark">Equal & Hashcode</span>
+                <span class="badge rounded-pill border p-2 text-dark">Stream API</span>
+                <span class="badge rounded-pill border p-2 text-dark">Data Logic</span>
+                <span class="badge rounded-pill border p-2 text-dark">Exption handel</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-5" style="background-color: #E0E1DD;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold" style="color: #1B263B;">Featured <span style="color: #C2A878;">Projects</span></h2>
+            <div style="width: 60px; height: 3px; background-color: #C2A878; margin: 10px auto;"></div>
+            <p class="text-muted">Explore my logic-based applications and creative designs.</p>
+        </div>
+
+        <div class="row g-4">
+            
+            <div id="store" class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div style="height: 180px; background-color: #1B263B; display: flex; align-items: center; justify-content: center; color: #C2A878;">
+                        <i class="bi bi-shop display-1"></i>
+                    </div>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">AL KORASHY Store</h5>
+                        <p class="card-text text-muted small">Luxury e-commerce landing page with high-end aesthetics and smooth animations.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-dark">HTML/CSS</span>
+                            <span class="badge bg-dark">GSAP</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://abdollahmo6908-ui.github.io/AL_KORASHY_STORE/" target="_blank" class="btn btn-primary btn-sm w-100 mb-2"><i class="bi bi-eye"></i> Live Demo</a>
+                            <div class="d-flex gap-2">
+                                <a href="https://github.com/7bdallah" target="_blank" class="btn btn-outline-dark btn-sm flex-fill"><i class="bi bi-github"></i> GitHub</a>
+                                <a href="files/ecommerce website.zip" download class="btn btn-outline-secondary btn-sm flex-fill"><i class="bi bi-download"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="educs" class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div style="height: 180px; background-color: #415A77; display: flex; align-items: center; justify-content: center; color: #E0E1DD;">
+                        <i class="bi bi-mortarboard display-1"></i>
+                    </div>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">EduCS Platform</h5>
+                        <p class="card-text text-muted small">Educational website for teaching programming basics and CS concepts to beginners.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-secondary">Web Tech</span>
+                            <span class="badge bg-secondary">CS Basics</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://abdollahmo6908-ui.github.io/EduCS/" target="_blank" class="btn btn-primary btn-sm w-100 mb-2"><i class="bi bi-eye"></i> Live Demo</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="wallet" class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div style="height: 180px; background-color: #1B263B; border-bottom: 4px solid #C2A878; display: flex; align-items: center; justify-content: center; color: #C2A878;">
+                        <i class="bi bi-wallet2 display-1"></i>
+                    </div>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">Digital E-Wallet</h5>
+                        <p class="card-text text-muted small">Secure financial logic handling transactions with structured database architecture.</p>
+                        <div class="mb-3">
+                            <span class="badge" style="background-color: #C2A878; color: #1B263B;">Java Spring</span>
+                            <span class="badge" style="background-color: #C2A878; color: #1B263B;">Oracle SQL</span>
+                        </div>
+                        <div class="mt-auto">
+                            <div class="d-flex gap-2">
+                                <a href="https://github.com/abdollahmo6908-ui/ewallet.git" target="_blank" class="btn btn-outline-dark btn-sm flex-fill"><i class="bi bi-github"></i> GitHub</a>
+                                <a href="files/ewallet-main.zip" download class="btn btn-outline-secondary btn-sm flex-fill"><i class="bi bi-download"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5 mb-4">
+                <h4 class="footer-heading">Abdullah Mohamed</h4>
+                <p style="max-width: 350px; line-height: 1.7;">
+                    Backend Developer focused on Java Spring Boot and Oracle SQL. 
+                    Building logic-driven applications with a touch of modern design.
+                </p>
+                <div class="social-box mt-3">
+                    <a href="https://github.com/abdollahmo6908-ui" target="_blank"><i class="bi bi-github"></i></a>
+                    <a href="mailto:abdollahmo6908@gmail.com"><i class="bi bi-envelope-at"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 mb-4 footer-links">
+                <h5 class="footer-heading">Navigation</h5>
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+            </div>
+
+            <div class="col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contact Info</h5>
+                <p class="mb-2"><i class="bi bi-geo-alt me-2" style="color: #c2a878;"></i> Egypt, Sharqiya</p>
+                <p class="mb-2"><i class="bi bi-mortarboard me-2" style="color: #c2a878;"></i> New Salhia University</p>
+                <p><i class="bi bi-check2-circle me-2" style="color: #c2a878;"></i> Logic & Backend Specialist</p>
+            </div>
+        </div>
+
+        <div class="copyright-area text-center">
+            <p>Made with Logic by <strong>Abdullah Ali</strong> &copy; 2026</p>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
